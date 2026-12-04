@@ -1538,8 +1538,6 @@
                 this.resultTitleEl    = this.qs( ".ptm-quiz .ptm-quiz-mode-result .ptm-quiz-title" );
                 this.resultDescEl     = this.qs( ".ptm-quiz .ptm-quiz-mode-result .ptm-quiz-description div" );
                 
-                this.shareFbEl        = this.qs( ".ptm-quiz .ptm-quiz-fb" );
-                this.shareTtEl        = this.qs( ".ptm-quiz .ptm-quiz-tt" );
                 
                 this.tryAgainBtn      = this.qs( ".ptm-quiz .ptm-quiz-try-again" );
                 
@@ -1552,9 +1550,7 @@
                 this.bannerEl.innerHTML = ``;
                 this.bannerEl.appendChild( this.bannerImg );
                 
-                // Sort out fb/tt
-                this.shareFbEl.href = "https://www.facebook.com/sharer/sharer.php/?u=" + window.location.href;
-                this.shareTtEl.href = "https://www.twitter.com/intent/tweet/?url=" + window.location.href;
+            
                 
                 // Reg events
                 this.rootEl.addEventListener( "mousedown", this.onAnswerMouseDown.bind( this ) );
