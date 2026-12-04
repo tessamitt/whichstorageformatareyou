@@ -1,1 +1,2103 @@
+<!-- PERSONALITY TEST/ -->
+
+    <!-- Info -->
+    
+    <!--
+        Created for free with Personality Test Maker by Scott
+        
+        You can make changes to your quiz by editing the data section below,
+        or using the import button at Personality Test Maker!
+        
+        Personality Test Maker:
+        https://scott2.neocities.org/personality-test-maker/
+        
+        Scott's Site:
+        https://scott2.neocities.org
+    -->
+    
+    <!-- JS -->
+    <script>
+        function PTMQuiz()
+        {
+            this.construct = function()
+            {
+                // **************************** DATA START ****************************
+                this.data = {
+                    "title": "Which Storage Format Are You?",
+                    "welcomeMessageEnable": true,
+                    "welcomeMessage": "Take this quiz to learn which storage format you are!",
+                    "bannerImageUrl": "https://i.postimg.cc/j5dvQ6gs/Whi.png",
+                    "results": [
+                        {
+                            "id": "local",
+                            "title": "You are Local Storage!",
+                            "description": "You're extremely brave and adventurous. You like to explore and try new things. By golly. You're just all around awesome!\n\nCool.\n",
+                            "bannerImageUrl": "https://i.ibb.co/HB5dh4S/crash-bandicoot.png"
+                        },
+                        {
+                            "id": "usb",
+                            "title": "You are a USB Drive!",
+                            "description": "You are inventive and resourceful. You always have a plan. You're always working on something new to achieve your goals!",
+                            "bannerImageUrl": "https://i.ibb.co/1RyPnfw/dr-neo-cortex.png"
+                        },
+                        {
+                            "id": "analog",
+                            "title": "You are Analog Storage!",
+                            "description": "Always getting into trouble and ending up in new places. Others like to protect you, and you have lots of friends. You're a chilled out person!",
+                            "bannerImageUrl": "https://i.ibb.co/DMQz294/tawna.png"
+                        },
+                        {
+                            "id": "optica",
+                            "title": "You are Optical Storage!",
+                            "description": "You're mysterious, and you don't say much. Sometimes people don't know what you're talking about. But you're there for others and make them feel invincible!",
+                            "bannerImageUrl": "https://i.ibb.co/zRgKXmx/aku-aku.png"
+                        },
+                        {
+                            "id": "extern",
+                            "title": "You are an External Hard Drive!",
+                            "description": "You're super loyal to your friends. You're very clever. You have a unique way of doing things, but you get the job done!",
+                            "bannerImageUrl": "https://i.ibb.co/NVC1KCm/dr-n-brio.png"
+                        },
+                        {
+                            "id": "cloud",
+                            "title": "You are Cloud Storage!",
+                            "description": "My goodness, you're hilarious! You really make people laugh! When you set your mind to something, it'd take a nothing short than a ton of dynmamite to stop you!",
+                            "bannerImageUrl": "https://i.ibb.co/1Zb9HhC/ripper-roo.png"
+                        }
+                    ],
+                    "questions": [
+                        {
+                            "txt": "What's your ideal accessory?",
+                            "answers": [
+                                {
+                                    "txt": "watch",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "mittens",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "bowtie",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "skinny scarf",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "toolbelt",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "meta glasses",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 2
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "txt": "Which of these is your favorite artist?\n",
+                            "answers": [
+                                {
+                                    "txt": "The Beatles",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "KATSEYE",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Frank Sinatra",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Destiny's Child",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Bruce Springsteen",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Daft Punk",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 2
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "txt": "What's your favorite hobby?",
+                            "answers": [
+                                {
+                                    "txt": "Watching movies",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Crochet",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Ceramics",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Going to the arcade",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Chopping wood",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Playing video games",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 2
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "txt": "What is your dream job?",
+                            "answers": [
+                                {
+                                    "txt": "Accountant",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Kindergarten teacher",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Librarian",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "DJ",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Firefighter",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "IT",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 2
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "txt": "What is your ideal pet?",
+                            "answers": [
+                                {
+                                    "txt": "Golden retriever",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Guinea pig",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Shelter cat",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Goldfish",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "German shepherd",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Roomba",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 2
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "txt": "What is your biggest strength?",
+                            "answers": [
+                                {
+                                    "txt": "Easy going",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Well-traveled",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Authentic",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Fun",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Dependable",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Innovative",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 2
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "txt": "What is your biggest weakness?",
+                            "answers": [
+                                {
+                                    "txt": "Risk averse",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Childish",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Technologically challenged",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Unreliable",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Too independent",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Too dependent on others",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 2
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "txt": "What's your ideal way to get around?",
+                            "answers": [
+                                {
+                                    "txt": "Thunderbird",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Moped",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Road bike",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Pick-up truck",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Lime scooter",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 2
+                                        }
+                                    ]
+                                },
+                                {
+                                    "txt": "Minivan",
+                                    "points": [
+                                        {
+                                            "resultId": "local",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "usb",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "analog",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "optica",
+                                            "amount": 2
+                                        },
+                                        {
+                                            "resultId": "extern",
+                                            "amount": 0
+                                        },
+                                        {
+                                            "resultId": "cloud",
+                                            "amount": 0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                };
+                // ***************************** DATA END *****************************
+                
+                // Prepare some vars
+                this.questionIdx = -1;
+                this.numQuestions = -1;
+                
+                // Get HTML elements
+                this.rootEl           = this.qs( ".ptm-quiz" );
+                
+                // Banner
+                this.bannerEl         = this.qs( ".ptm-quiz .ptm-quiz-banner" );
+                this.bannerImg        = document.createElement( "img" );
+                
+                // Title
+                this.quizTitleEl      = this.qs( ".ptm-quiz .ptm-quiz-quiz-title" );
+                
+                // Welcome
+                this.modeWelcomeEl    = this.qs( ".ptm-quiz .ptm-quiz-mode-welcome" );
+                this.welcomeMessageEl = this.qs( ".ptm-quiz .ptm-quiz-welcome-message" );
+                this.startBtn         = this.qs( ".ptm-quiz .ptm-quiz-start" );
+                
+                // Questions + Answers
+                this.modeQuestionEl   = this.qs( ".ptm-quiz .ptm-quiz-mode-question" );
+                
+                this.questionNumEl    = this.qs( ".ptm-quiz .ptm-quiz-question .ptm-quiz-num" );
+                this.questionTxtEl    = this.qs( ".ptm-quiz .ptm-quiz-question .ptm-quiz-txt div" );
+                
+                this.answersEl        = this.qs( ".ptm-quiz .ptm-quiz-answers" );
+                this.answerEl         = this.qs( ".ptm-quiz .ptm-quiz-answer" );
+                
+                this.progressBarEl    = this.qs( ".ptm-quiz .ptm-quiz-progress .ptm-quiz-inner" );
+                
+                this.progressTxtEl    = this.qs( ".ptm-quiz .ptm-quiz-progress .ptm-quiz-txt" );
+                
+                // Results
+                this.modeResultEl     = this.qs( ".ptm-quiz .ptm-quiz-mode-result" );
+                
+                this.resultTitleEl    = this.qs( ".ptm-quiz .ptm-quiz-mode-result .ptm-quiz-title" );
+                this.resultDescEl     = this.qs( ".ptm-quiz .ptm-quiz-mode-result .ptm-quiz-description div" );
+                
+                this.shareFbEl        = this.qs( ".ptm-quiz .ptm-quiz-fb" );
+                this.shareTtEl        = this.qs( ".ptm-quiz .ptm-quiz-tt" );
+                
+                this.tryAgainBtn      = this.qs( ".ptm-quiz .ptm-quiz-try-again" );
+                
+                // Sort out the progress bar (hide its text)
+                this.progressBarEl.style.color = "rgba(255, 0, 198, 0.8)";
+                
+                // Sort out the banner <img>
+                this.bannerImg.setAttribute( "alt", "" );
+                this.bannerImg.src = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+P+/HgAFhAJ/wlseKgAAAABJRU5ErkJggg==";
+                this.bannerEl.innerHTML = ``;
+                this.bannerEl.appendChild( this.bannerImg );
+                
+                // Sort out fb/tt
+                this.shareFbEl.href = "https://www.facebook.com/sharer/sharer.php/?u=" + window.location.href;
+                this.shareTtEl.href = "https://www.twitter.com/intent/tweet/?url=" + window.location.href;
+                
+                // Reg events
+                this.rootEl.addEventListener( "mousedown", this.onAnswerMouseDown.bind( this ) );
+                this.startBtn.addEventListener( "click", this.onStartBtnClick.bind( this ) );
+                this.tryAgainBtn.addEventListener( "click", this.onTryAgainBtnClick.bind( this ) );
+                
+                // Strict object
+                Object.seal( this );
+            }
+            
+            this.start = function()
+            {
+                // Sort out welcome title and text
+                this.quizTitleEl.innerHTML = this.htmlOut( this.data.title );
+                this.welcomeMessageEl.innerHTML = this.nl2br( this.htmlOut(  this.data.welcomeMessage ) );
+                
+                // Reset question number and points
+                this.questionIdx = -1;
+                this.numQuestions = this.data.questions.length;
+                
+                // Reset points for each result to 0
+                for( var i = 0; i != this.data.results.length; i++ )
+                {
+                    this.data.results[ i ].points = 0;
+                }
+                
+                // Sort Banner/Quiz Title
+                if( this.data.bannerImageUrl == "" )
+                {
+                    this.turnOff( this.bannerEl );
+                    this.turnOn( this.quizTitleEl );
+                }
+                else
+                {
+                    this.bannerImg.src = this.data.bannerImageUrl;
+                    this.turnOff( this.quizTitleEl );
+                    this.turnOn( this.bannerEl );
+                }
+                       
+                // If have a welcome message, show that first
+                if( this.data.welcomeMessageEnable == true )
+                {
+                    this.turnOff( this.modeResultEl );
+                    this.turnOff( this.modeQuestionEl );
+                    this.turnOn( this.modeWelcomeEl );
+                    return;
+                }
+                
+                // Otherwise, go straight to first question
+                this.nextQuestion();
+                this.turnOff( this.modeWelcomeEl );
+                this.turnOff( this.modeResultEl );
+                this.turnOn( this.modeQuestionEl );
+            }
+            
+            // Increase question number and update UI for this question
+            this.nextQuestion = function()
+            {
+                this.questionIdx++;
+                
+                // If passed last question, go mode result
+                if( this.questionIdx == this.numQuestions )
+                {
+                    this.showResult();
+                    return;
+                }
+                
+                // Question number/title
+                this.questionNumEl.innerHTML = ( this.questionIdx + 1 );
+                this.questionTxtEl.innerHTML = ( this.nl2br( this.htmlOut( this.data.questions[ this.questionIdx ].txt ) ) );
+                
+                // Answers
+                this.answersEl.innerHTML = ``;
+                
+                for( var i = 0; i != this.data.questions[ this.questionIdx ].answers.length; i++ )
+                {
+                    var newAnswerEl = this.answerEl.cloneNode( true );
+                    newAnswerEl.innerHTML = this.htmlOut( this.data.questions[ this.questionIdx ].answers[ i ].txt );
+                    this.answersEl.appendChild( newAnswerEl );
+                    newAnswerEl.addEventListener( "click", this.onAnswerClick.bind( this ) );
+                }
+                
+                // Progress bar
+                var i1 = ( this.questionIdx + 1 ) / this.numQuestions;
+                var i2 = i1 * 100;
+                var percent = Math.round( i2 );
+                this.progressBarEl.style.width = percent + "%";
+                
+                // Progress text
+                this.progressTxtEl.innerHTML = ( this.questionIdx + 1 ) + " of " + this.numQuestions;
+            }
+            
+            // Stops highlight on double-click
+            this.onAnswerMouseDown = function( e )
+            {
+                e.preventDefault();
+            }
+            
+            // When start button is clicked in mode-welcome
+            this.onStartBtnClick = function( e )
+            {
+                this.turnOff( this.modeWelcomeEl );
+                this.turnOff( this.modeResultEl );
+                this.turnOn( this.modeQuestionEl );
+                this.nextQuestion();
+            }
+            
+            // When an answer clicked
+            this.onAnswerClick = function( e )
+            {
+                // Get answer elements
+                var answerEls = this.qsa( ".ptm-quiz-answer", this.answersEl );
+                
+                // Determine index of the one clicked
+                var answerIdx = -1;
+                
+                for( var i = 0; i != answerEls.length; i++ )
+                {
+                    if( answerEls[ i ] != e.target ) continue;
+                    answerIdx = i;
+                    break;
+                }
+                
+                // Add the relevant points to the relevant results
+                var answer = this.data.questions[ this.questionIdx ].answers[ answerIdx ];
+                
+                for( var i = 0; i != this.data.results.length; i++ )
+                {
+                    this.data.results[ i ].points += answer.points[ i ].amount;
+                }
+                
+                this.nextQuestion();
+                return false;
+            }
+            
+            this.showResult = function()
+            {
+                // Turn off the Quiz Title
+                this.turnOff( this.quizTitleEl );
+                // Turn off mode-question
+                this.turnOff( this.modeQuestionEl );
+                
+                // Determine which result
+                var highestIdx = 0;
+                var highestPoints = 0;
+                
+                for( var i = 0; i != this.data.results.length; i++ )
+                {
+                    if( this.data.results[ i ].points > highestPoints )
+                    {
+                        highestPoints = this.data.results[ i ].points;
+                        highestIdx = i;
+                    }
+                }
+                
+                var result = this.data.results[ highestIdx ];
+                
+                // Sort banner
+                if( result.bannerImageUrl != "" )
+                {
+                    this.bannerImg.src = result.bannerImageUrl;
+                    this.turnOn( this.bannerEl );
+                }
+                
+                // Sort title and description
+                this.resultTitleEl.innerHTML = this.htmlOut( result.title );
+                this.resultDescEl.innerHTML = this.nl2br( this.htmlOut( result.description ) );
+                
+                // Turn on mode-result
+                this.turnOn( this.modeResultEl );
+            }
+            
+            this.onTryAgainBtnClick = function()
+            {
+                this.start();
+            }
+            
+            // === Helpers ===
+            
+            this.qs = function( qryStr ) { return document.querySelector( qryStr ); }
+            this.qsa = function( qryStr ) { return document.querySelectorAll( qryStr ); }
+            this.turnOff = function( el ) { if( !el.classList.contains( "off" ) ) el.classList.add( "off" ); }
+            this.turnOn = function( el ) { if( el.classList.contains( "off" ) ) el.classList.remove( "off" ); }
+            this.nl2br = function( str ) { return str.replace( /\n/g, "<br>" ); }
+            this.htmlOut = function( Str ) { var p = document.createElement( "p" ); p.textContent = Str; var converted = p.innerHTML; return converted; }
+            
+            this.construct();
+        }
+    </script>
+    
+    <!-- CSS -->
+    <style>
+        /* CSS Basics/Reset */
+        
+        .ptm-quiz, .ptm-quiz *
+        {
+            margin:0;
+            padding:0;
+            border:0;
+            box-sizing:border-box;
+        }
+        
+        .ptm-quiz *:last-child
+        {
+            margin-bottom:0;
+        }
+        
+        .ptm-quiz
+        {
+            min-height:100%;
+            font-size:1rem;
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight:normal;
+            font-style:normal;
+            text-decoration:none;
+            background-color:rgb(212,212,212);
+            border:solid 1px rgb(192,192,192);
+            color:rgb(0,0,0);
+            max-width:640px;
+            margin:0 auto 1em auto;
+            padding:0.5em;
+            text-align:left;
+        }
+        
+        /* Override elements */
+        
+        .ptm-quiz a
+        {
+            color:rgb(255,99,71);
+            text-decoration:underline;
+        }
+        
+        .ptm-quiz input[type=button]
+        {
+            display:inline-block;
+            background-color:rgb(255,102,0);
+            color:rgb(255,255,255);
+            font-weight:bold;
+            padding:0.25rem 0.75rem;
+            font-size:0.8rem;
+            outline:none;
+            cursor:pointer;
+            text-decoration:none;
+            border-radius:0.2em;
+        }
+        
+        .ptm-quiz input[type=button]:hover
+        {
+            background-color:rgb(255,153,0);
+            outline:none;
+        }
+        
+        .ptm-quiz input[type=button]:active
+        {
+            background-color:rgb(255,204,0);
+            outline:none;
+        }
+        
+        /* Re-Usable */
+        
+        .ptm-quiz .off
+        {
+            display:none;
+        }
+        
+        /* Banner/Title */
+        
+        .ptm-quiz .ptm-quiz-banner
+        {
+            background-color:rgb(0,0,0);
+            margin-bottom:0.5em;
+            color:rgb(212,212,212);
+            font-family:"Courier New",monotype;
+            padding:0em;
+        }
+        
+        .ptm-quiz .ptm-quiz-banner img
+        {
+            max-width:100%;
+            vertical-align:top;
+        }
+        
+        .ptm-quiz .ptm-quiz-quiz-title
+        {
+            background-color:rgb(14, 235, 17);
+            padding:1rem;
+            font-weight:bold;
+            text-align:center;
+            margin-bottom:0.5rem;
+            font-size:1.5rem;
+        }
+        
+        /* mode-welcome */
+        
+        .ptm-quiz .ptm-quiz-welcome-message
+        {
+            background-color:rgb(242,241,232);
+            padding:0.5em;
+        }
+        
+        .ptm-quiz .ptm-quiz-start
+        {
+            border-top:solid 1px rgb(212,212,212);
+            background:rgb(255,255,255);
+            padding:0.5rem;
+            text-align:center;
+            margin-bottom:0.5rem;
+        }
+        
+        /* mode-question - Question */
+        
+        .ptm-quiz .ptm-quiz-mode-question
+        {
+            margin-bottom:0.5em;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-question
+        {
+            display:flex;
+            margin-bottom:0.5em;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-question .ptm-quiz-num
+        {
+            background-color:rgb(230, 5, 167);
+            padding:1em;
+            color:rgb(255,255,255);
+            font-size:1.5em;
+            font-weight:bold;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-question .ptm-quiz-txt
+        {
+            flex:1;
+            background-color:rgb(255, 199, 0);
+            padding:0.5rem 0.75em;
+            font-size:1.25em;
+            font-weight:bold;
+            display:flex;
+            justify-content:flex-start;
+            align-items:center;
+        }
+        
+        /* mode-question - Answers */
+        
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-answers .ptm-quiz-answer
+        {
+            background-color:rgb(255,255,255);
+            padding:0.5em;
+            color:rgb(0,0,0);
+            margin-bottom:0.5em;
+            text-align:left;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-answers .ptm-quiz-answer:hover,
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-answers .ptm-quiz-answer:active
+        {
+            background-color:rgb(175,216,229);
+            cursor:pointer;
+        }
+        
+        /* mode-question - Progress */
+        
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-progress
+        {
+            display:flex;
+            padding:0.5em;
+            background-color:rgb(255,255,255);
+            align-items:center;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-progress .ptm-quiz-bar
+        {
+            flex:1;
+            background-color:rgb(211,211,211);
+            height:0.8em;
+            overflow:hidden;
+            margin-right:1em;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-progress .ptm-quiz-bar .ptm-quiz-inner
+        {
+            overflow:hidden;
+            width:50%;
+            background-color:rgb(149,239,150);
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-question .ptm-quiz-progress .ptm-quiz-txt
+        {
+            font-weight:bold;
+        }
+        
+        
+        /* mode-result */
+        
+        .ptm-quiz .ptm-quiz-mode-result
+        {
+            margin-bottom:0.5rem;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-result .ptm-quiz-title
+        {
+            background-color:rgb(251,165,44);
+            font-size:1.5em;
+            padding:0.75rem;
+            font-weight:bold;
+            text-align:left;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-result .ptm-quiz-desc-share
+        {
+            background-color:rgb(242,241,232);
+            padding:0.5em;
+            display:flex;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-result .ptm-quiz-description
+        {
+            text-align:left;
+            flex:1;
+            margin-right:1rem;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-result .ptm-quiz-share
+        {
+            text-align:center;
+            width:8rem;
+            font-size:0.8em;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-result .ptm-quiz-share-title
+        {
+            margin-bottom:1em;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-result .ptm-quiz-share a
+        {
+            display:block;
+            text-align:center;
+            background-color:rgb(0,0,0);
+            color:white;
+            margin-bottom:1em;
+            padding:1em;
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-result .ptm-quiz-share a.ptm-quiz-fb
+        {
+            background-color:rgb(76,102,164);
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-result .ptm-quiz-share a.ptm-quiz-tt
+        {
+            background-color:rgb(85,172,238);
+        }
+        
+        .ptm-quiz .ptm-quiz-mode-result .ptm-quiz-try-again
+        {
+            padding:0.5em;
+            border-top:solid 1px rgb(212,212,212);
+            background:rgb(255,255,255);
+            text-align:center;
+        }
+        
+        .ptm-quiz .ptm-quiz-footer
+        {
+            text-align:right;
+            font-size:0.75em;
+        }
+    </style>
+    
+    <!-- HTML -->
+    <div class="ptm-quiz">
+        <div class="ptm-quiz-banner off">
+            &lt;img&gt;
+        </div>
+        <div class="ptm-quiz-quiz-title off">
+            Quiz title
+        </div>
+        <div class="ptm-quiz-mode-welcome off">
+            <div class="ptm-quiz-welcome-message">
+                Welcome message
+            </div>
+            <div class="ptm-quiz-start">
+                <input type="button" value="Start">
+            </div>
+        </div>
+        <div class="ptm-quiz-mode-question off">
+            <div class="ptm-quiz-question">
+                <div class="ptm-quiz-num">
+                    0
+                </div>
+                <div class="ptm-quiz-txt"><div>
+                    Question text
+                </div></div>
+            </div>
+            <div class="ptm-quiz-answers">
+                <div class="ptm-quiz-answer">
+                    Answer text
+                </div>
+            </div>
+            <div class="ptm-quiz-progress">
+                <div class="ptm-quiz-bar">
+                    <div class="ptm-quiz-inner">
+                        Progress bar
+                    </div>
+                </div>
+                <div class="ptm-quiz-txt">
+                    X of Y
+                </div>
+            </div>
+        </div>
+        <div class="ptm-quiz-mode-result off">
+            <div class="ptm-quiz-title">
+                Result title
+            </div>
+            <div class="ptm-quiz-desc-share">
+                <div class="ptm-quiz-description"><div>
+                    Result description
+                </div></div>
+                <div class="ptm-quiz-share">
+                    <div class="ptm-quiz-share-title">
+                        Share this quiz!
+                    </div>
+                    <a href="https://scott2.neocities.org" target="_blank" class="ptm-quiz-fb">Facebook</a>
+                    <a href="https://scott2.neocities.org" target="_blank" class="ptm-quiz-tt">Twitter</a>
+                </div>
+            </div>
+            <div class="ptm-quiz-try-again">
+                <input type="button" value="Try again!">
+            </div>
+        </div>
+        <div class="ptm-quiz-footer">
+            Created free with <a href="https://scott2.neocities.org/personality-test-maker/" target="_blank">Personality Test Maker</a> by <a href="https://scott2.neocities.org" target="_blank">Scott</a>
+        </div>
+    </div>
+    
+    <!-- Init JS -->
+    <script>
+        var ptmQuiz = new PTMQuiz();
+        ptmQuiz.start();
+    </script>
+    
+<!-- /PERSONALITY TEST -->
 
